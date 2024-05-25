@@ -9,4 +9,8 @@ I've decided to use an SQL database for everything (at least for now), even thou
 
 Some important terms here, because I didn't only use them in the DB but actually all throughout the application, so...
 
-
+* **Organ** ... this is sort of the basis for both people and organizations.
+* **Person** ... a natural person.
+* **Organization** ... an organization (any sort of organized group really).
+* **Relation** ... a connection between *two people* (no organizations here).
+* **Membership** ... a membership of an *Organ* (Person, Organization, etc.) in some *Organization*.
