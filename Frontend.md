@@ -33,7 +33,7 @@ Same as the person page only for organizations.
 
 Once again, if you're authorized, you can also edit the organization.
 
-![Edit organization](https://raw.githubusercontent.com/MattMoony/glass-pane/master/images/edit-organization.png)
+![Edit organization](https://raw.githubusercontent.com/MattMoony/glass-pane/master/images/edit-organziation.png)
 
 There's also another page for creating a new organization - just `/o`. However, you also have to be logged in to use this.
 
