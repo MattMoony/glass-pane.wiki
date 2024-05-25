@@ -22,3 +22,7 @@ And here is how these objects and many more are currently connected in the datab
 ## Tech
 
 I already mentioned I'm using an SQL db - currently it's Postgres to be precise. Plus, I'm using [Supabase](https://supabase.com/) for hosting rn, since it's just really easy and was a way for me to quickly launch stuff.
+
+# API
+
+I started work on an OpenAPI definition of the API ([`openapi.yaml`](https://github.com/MattMoony/glass-pane/blob/master/openapi.yaml)) but haven't gotten to far there yet, tbh. I do, however, have a Postman Collection for the API endpoints in the base directory of the repo ([`glass-pane.postman_collection.json`](https://github.com/MattMoony/glass-pane/blob/master/glass-pane.postman_collection.json)), so you can check that out - it's _rather_ complete.
