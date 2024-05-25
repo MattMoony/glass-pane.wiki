@@ -26,3 +26,7 @@ I already mentioned I'm using an SQL db - currently it's Postgres to be precise.
 # API
 
 I started work on an OpenAPI definition of the API ([`openapi.yaml`](https://github.com/MattMoony/glass-pane/blob/master/openapi.yaml)) but haven't gotten to far there yet, tbh. I do, however, have a Postman Collection for the API endpoints in the base directory of the repo ([`glass-pane.postman_collection.json`](https://github.com/MattMoony/glass-pane/blob/master/glass-pane.postman_collection.json)), so you can check that out - it's _rather_ complete.
+
+## AAA
+
+Rn, _AAA_ is also a bit messed up - I have at least some basic authentication - i.e. JWT and HTTP-only cookies for the API - but authorization and accounting haven't really been implemented yet. The only factor for authorization (i.e. for being able to edit content) rn is literally just having a user account.
