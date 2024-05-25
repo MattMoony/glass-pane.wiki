@@ -1,0 +1,1 @@
+I'll do my best to start documenting the code base of *glass-pane* here a little.
