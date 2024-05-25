@@ -14,3 +14,7 @@ Some important terms here, because I didn't only use them in the DB but actually
 * **Organization** ... an organization (any sort of organized group really).
 * **Relation** ... a connection between *two people* (no organizations here).
 * **Membership** ... a membership of an *Organ* (Person, Organization, etc.) in some *Organization*.
+
+And here is how these objects and many more are currently connected in the database - I'm also not quite satisfied with the ER model, so I'll probably change some things here in the future as well.
+
+![ERD](https://raw.githubusercontent.com/MattMoony/glass-pane/master/images/erd_datagrip.png)
